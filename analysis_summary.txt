@@ -1,0 +1,25 @@
+Regression Analysis Results:
+R2 = 0.1207
+MAE = 8272.91
+Regression Coefficients:
+  experience_years: 1346.8592
+  matched_skill_count: 749.5707
+  edu_Associate: -2852.9974
+  edu_Bachelor: 4338.9087
+  edu_Doctor: -9187.0093
+  edu_High School: -3712.8679
+  edu_Master: 12849.4559
+  edu_Unlimited: 2153.0219
+  edu_Vocational: -3588.5119
+
+Clustering Results:
+  3 clusters represent different salary/experience/skill combinations.
+Visualization Files:
+  salary_experience_cluster.png: cluster distribution of experience, salary, and skill count.
+  salary_by_education.png: salary distribution across education levels.
+  salary_skill_count.png: relationship between skill count and salary.
+
+Analysis Conclusions:
+  1. Experience and matched skill count both have positive effects on salary.
+  2. Education level still matters for salary, with bachelor and above generally earning more.
+  3. For data-related roles, more matched skills tend to correspond to higher salary ranges.
